@@ -1,0 +1,41 @@
+# Archivos de configuración local
+*.log
+*.cache
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos subidos por usuarios (fotos de mascotas)
+uploads/mascotas/*
+!uploads/mascotas/.gitkeep
+
+# No subir archivos de configuración con credenciales
+# Si tienes un config.php con passwords, agregarlo aquí
+
+# Archivos temporales de PHP
+*.php~
+.phpunit.cache/
+
+# Node modules si llegaras a usar
+node_modules/
+
+# Composer
+vendor/
+composer.lock
+
+# Archivos de backup
+*.bak
+*.backup
+*.old
+
+# Archivos específicos de Windows
+ehthumbs.db

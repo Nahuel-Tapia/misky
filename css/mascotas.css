@@ -1,0 +1,563 @@
+/* Estilos para la página de Agregar Mascota */
+
+.page-header {
+    margin-bottom: 40px;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #4ec9b0;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.page-title .icon {
+    font-size: 3rem;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.page-subtitle {
+    color: #888;
+    font-size: 1.1rem;
+}
+
+.form-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    border: 2px solid #f0f0f0;
+}
+
+.form-section {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.form-section:last-of-type {
+    border-bottom: none;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2d2d2d;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-icon {
+    font-size: 1.8rem;
+}
+
+/* Upload de foto */
+.photo-upload-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.photo-preview {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #4ec9b0;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.photo-preview:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(78, 201, 176, 0.3);
+}
+
+.photo-placeholder {
+    text-align: center;
+    color: #4ec9b0;
+}
+
+.photo-placeholder svg {
+    color: #4ec9b0;
+    margin-bottom: 10px;
+}
+
+.photo-placeholder p {
+    font-size: 14px;
+    margin: 0;
+    font-weight: 500;
+}
+
+#photoImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-input {
+    display: none;
+}
+
+.btn-upload {
+    display: inline-block;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #4ec9b0 0%, #5a9b8e 100%);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 5px 15px rgba(78, 201, 176, 0.3);
+}
+
+.btn-upload:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(78, 201, 176, 0.4);
+}
+
+.btn-upload span {
+    margin-right: 5px;
+}
+
+/* Form Groups */
+.form-group-custom {
+    margin-bottom: 25px;
+}
+
+.form-group-custom label {
+    display: block;
+    font-weight: 600;
+    color: #2d2d2d;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.form-group-custom input,
+.form-group-custom select,
+.form-group-custom textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.form-group-custom input:focus,
+.form-group-custom select:focus,
+.form-group-custom textarea:focus {
+    outline: none;
+    border-color: #4ec9b0;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(78, 201, 176, 0.1);
+}
+
+.form-group-custom textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-group-custom input::placeholder,
+.form-group-custom textarea::placeholder {
+    color: #aaa;
+}
+
+/* Botones de acción */
+.form-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    margin-top: 30px;
+    padding-top: 30px;
+    border-top: 2px solid #f0f0f0;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #4ec9b0 0%, #5a9b8e 100%);
+    color: white;
+    box-shadow: 0 5px 15px rgba(78, 201, 176, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(78, 201, 176, 0.4);
+}
+
+.btn-secondary {
+    background: #f0f0f0;
+    color: #666;
+}
+
+.btn-secondary:hover {
+    background: #e0e0e0;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .form-card {
+        padding: 25px 20px;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.3rem;
+    }
+    
+    .photo-preview {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-section {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Select custom styles */
+.form-group-custom select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%234ec9b0' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 40px;
+}
+
+/* Estados de validación */
+.form-group-custom input:invalid:not(:placeholder-shown),
+.form-group-custom select:invalid:not(:placeholder-shown) {
+    border-color: #ff6b6b;
+}
+
+.form-group-custom input:valid:not(:placeholder-shown),
+.form-group-custom select:valid:not(:placeholder-shown) {
+    border-color: #51cf66;
+}
+
+/* ===================================
+   ESTILOS PARA MIS MASCOTAS
+   =================================== */
+
+.mascotas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.btn-add-pet {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #4ec9b0 0%, #5a9b8e 100%);
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(78, 201, 176, 0.3);
+}
+
+.btn-add-pet span {
+    font-size: 1.5rem;
+}
+
+.btn-add-pet:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(78, 201, 176, 0.4);
+    color: white;
+    text-decoration: none;
+}
+
+/* Alertas */
+.alert {
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    border: 2px solid #c3e6cb;
+}
+
+.alert-danger {
+    background: #f8d7da;
+    color: #721c24;
+    border: 2px solid #f5c6cb;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 80px 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+
+.empty-icon {
+    font-size: 5rem;
+    margin-bottom: 20px;
+    animation: bounce 2s infinite;
+}
+
+.empty-state h3 {
+    font-size: 1.8rem;
+    color: #2d2d2d;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: #888;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Grid de Mascotas */
+.mascotas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.mascota-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.mascota-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #4ec9b0, #5a9b8e);
+}
+
+.mascota-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    border-color: #4ec9b0;
+}
+
+.mascota-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    border: 4px solid #4ec9b0;
+    position: relative;
+}
+
+.mascota-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mascota-photo-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #4ec9b0 0%, #5a9b8e 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: white;
+}
+
+.mascota-badge {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.mascota-info {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.mascota-nombre {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #2d2d2d;
+    margin-bottom: 5px;
+}
+
+.mascota-raza {
+    color: #4ec9b0;
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.mascota-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.detail-icon {
+    font-size: 1.2rem;
+}
+
+.mascota-chip {
+    background: #fff3cd;
+    color: #856404;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.mascota-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-action {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.btn-edit {
+    background: #4ec9b0;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #3daa94;
+    transform: translateY(-2px);
+    color: white;
+    text-decoration: none;
+}
+
+.btn-view {
+    background: #f0f0f0;
+    color: #666;
+}
+
+.btn-view:hover {
+    background: #e0e0e0;
+    transform: translateY(-2px);
+    color: #666;
+    text-decoration: none;
+}
+
+/* Responsive para Mis Mascotas */
+@media (max-width: 768px) {
+    .mascotas-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .btn-add-pet {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .mascotas-grid {
+        grid-template-columns: 1fr;
+    }
+}
+

@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+}
+
+.login-box {
+    background: #1e1e1e;
+    border-radius: 25px;
+    padding: 50px 40px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(78, 201, 176, 0.1);
+}
+
+/* Logo Section */
+.logo-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.brand-name {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #4ec9b0;
+    letter-spacing: 12px;
+    margin-bottom: 35px;
+    text-shadow: 0 0 30px rgba(78, 201, 176, 0.5);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 20px rgba(78, 201, 176, 0.3);
+    }
+    to {
+        text-shadow: 0 0 35px rgba(78, 201, 176, 0.6);
+    }
+}
+
+.logo-icon {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.logo-icon:hover {
+    transform: scale(1.05);
+}
+
+.logo-icon svg {
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(0 5px 15px rgba(90, 155, 142, 0.4));
+}
+
+/* Form Styles */
+.login-form {
+    margin: 40px 0;
+}
+
+.form-group {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 18px 15px 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: none;
+    border-bottom: 3px solid #444;
+    border-radius: 8px 8px 0 0;
+    color: #fff;
+    font-size: 17px;
+    outline: none;
+    transition: all 0.4s ease;
+}
+
+.form-group input:focus {
+    border-bottom-color: #4ec9b0;
+    background: rgba(78, 201, 176, 0.1);
+    box-shadow: 0 5px 15px rgba(78, 201, 176, 0.2);
+}
+
+.form-group label {
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    color: #888;
+    font-size: 16px;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus ~ label,
+.form-group input:valid ~ label {
+    top: -5px;
+    font-size: 12px;
+    color: #4ec9b0;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(135deg, #4ec9b0 0%, #5a9b8e 100%);
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    margin-top: 30px;
+    text-transform: uppercase;
+    box-shadow: 0 8px 20px rgba(78, 201, 176, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-login::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn-login:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.btn-login:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(78, 201, 176, 0.5);
+}
+
+.btn-login:active {
+    transform: translateY(0) scale(0.98);
+}
+
+/* Register Section */
+.register-section {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.register-link {
+    display: inline-block;
+    padding: 16px 60px;
+    background: transparent;
+    border: 3px solid #4ec9b0;
+    border-radius: 12px;
+    color: #4ec9b0;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 3px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.register-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(78, 201, 176, 0.3), transparent);
+    transition: left 0.5s;
+}
+
+.register-link:hover::before {
+    left: 100%;
+}
+
+.register-link:hover {
+    background: #4ec9b0;
+    color: #1e1e1e;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(78, 201, 176, 0.4);
+}
+
+.already-account {
+    margin-top: 20px;
+    color: #888;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* Footer */
+.footer-brand {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #333;
+}
+
+.adalo-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    background: rgba(78, 201, 176, 0.1);
+    border-radius: 25px;
+    border: 1px solid rgba(78, 201, 176, 0.3);
+}
+
+.badge-icon {
+    font-size: 20px;
+}
+
+.badge-text {
+    color: #4ec9b0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+/* Responsive */
+@media (min-width: 1200px) {
+    .login-container {
+        max-width: 550px;
+    }
+    
+    .login-box {
+        padding: 60px 50px;
+    }
+    
+    .brand-name {
+        font-size: 4.5rem;
+        letter-spacing: 15px;
+    }
+    
+    .logo-icon {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    .login-container {
+        max-width: 420px;
+        padding: 20px;
+    }
+    
+    .login-box {
+        padding: 40px 30px;
+    }
+    
+    .brand-name {
+        font-size: 3rem;
+        letter-spacing: 8px;
+    }
+    
+    .logo-icon {
+        width: 170px;
+        height: 170px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        padding: 30px 20px;
+    }
+
+    .brand-name {
+        font-size: 2.5rem;
+        letter-spacing: 5px;
+    }
+
+    .logo-icon {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .register-link {
+        padding: 14px 40px;
+    }
+}

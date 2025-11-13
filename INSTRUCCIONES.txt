@@ -1,0 +1,98 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                    INSTALACIÓN RÁPIDA - MISKY                    ║
+║                      IA Veterinaria System                       ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📋 PASO 1: CONFIGURAR LA BASE DE DATOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Abre phpMyAdmin en tu navegador (ya debería estar abierto)
+   URL: http://localhost/phpmyadmin
+
+2. Haz clic en la pestaña "SQL" en la parte superior
+
+3. Copia TODO el contenido del archivo:
+   📁 database/instalar.sql
+
+4. Pega el código en el campo de SQL
+
+5. Haz clic en el botón "Continuar" o "Go"
+
+6. ✅ Deberías ver el mensaje: "Consulta ejecutada correctamente"
+
+
+📋 PASO 2: ACCEDER AL SISTEMA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ahora puedes acceder a MISKY:
+
+🌐 URL Principal: http://localhost/misky/login.php
+
+👤 CREDENCIALES DE ADMINISTRADOR:
+   Usuario:    admin
+   Contraseña: admin123
+
+👤 CREDENCIALES ALTERNATIVAS (demo):
+   Usuario:    demo
+   Contraseña: demo123
+
+
+📋 PASO 3: USAR EL SISTEMA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Una vez que inicies sesión:
+
+1. 🏠 Verás el Dashboard principal
+2. 🐾 Haz clic en "Mis Mascotas" en el menú
+3. ➕ Haz clic en "+ Agregar Mascota"
+4. 📝 Completa el formulario con los datos de tu mascota
+5. 📸 Opcional: Sube una foto
+6. ✅ Haz clic en "Guardar Mascota"
+
+
+🎯 FUNCIONALIDADES DISPONIBLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Sistema de Login/Registro
+✅ Agregar Mascotas
+   - Foto de perfil
+   - Información básica (nombre, especie, raza, sexo)
+   - Edad y peso
+   - Información médica (alergias, enfermedades)
+✅ Ver Mis Mascotas
+✅ Dashboard principal
+
+
+🔧 SOLUCIÓN DE PROBLEMAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❌ Error: "Base de datos no encontrada"
+   → Ejecuta el script instalar.sql en phpMyAdmin
+
+❌ Error: "Usuario o contraseña incorrectos"
+   → Verifica: admin / admin123
+   → Asegúrate de ejecutar el script SQL completo
+
+❌ La página no carga
+   → Verifica que XAMPP esté corriendo (Apache + MySQL)
+   → URL correcta: http://localhost/misky/login.php
+
+❌ No puedo subir fotos
+   → La carpeta uploads/mascotas/ debe tener permisos de escritura
+
+
+📞 PRÓXIMOS PASOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Funcionalidades futuras:
+- 📝 Editar información de mascotas
+- 👁️ Ver perfil completo de mascota
+- 🗑️ Eliminar mascotas
+- 🏥 Consultas con IA
+- 📊 Historial médico
+- 📅 Recordatorios de vacunas
+
+
+╔══════════════════════════════════════════════════════════════════╗
+║                  ¡Listo para comenzar! 🐾                       ║
+╚══════════════════════════════════════════════════════════════════╝

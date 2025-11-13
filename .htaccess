@@ -1,0 +1,17 @@
+# Habilitar rewrite engine
+RewriteEngine On
+
+# Si se accede a index.php o a la raíz sin sesión, redirigir a login
+# Esto es manejado por PHP en index.php
+
+# Establecer index.php como página de inicio
+DirectoryIndex index.php
+
+# Prevenir listado de directorios
+Options -Indexes
+
+# Proteger archivos sensibles
+<FilesMatch "\.(sql|md)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
